@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<meta charset='utf-8'>
+<br>1. Vélo 2022 1%-4%<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>regions</th>
+      <th>velo_2022</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Corse-du-Sud</td>
+      <td>3.99</td>
+    </tr>
+    <tr>
+      <td>Dordogne</td>
+      <td>3.23</td>
+    </tr>
+    <tr>
+      <td>Calvados</td>
+      <td>3.02</td>
+    </tr>
+    <tr>
+      <td>Aube</td>
+      <td>2.77</td>
+    </tr>
+    <tr>
+      <td>Hautes-Alpes</td>
+      <td>2.66</td>
+    </tr>
+    <tr>
+      <td>Creuse</td>
+      <td>2.49</td>
+    </tr>
+    <tr>
+      <td>Cher</td>
+      <td>2.38</td>
+    </tr>
+    <tr>
+      <td>Eure</td>
+      <td>2.23</td>
+    </tr>
+    <tr>
+      <td>Ain</td>
+      <td>2.16</td>
+    </tr>
+    <tr>
+      <td>Gard</td>
+      <td>2.13</td>
+    </tr>
+    <tr>
+      <td>Alpes-Maritimes</td>
+      <td>2.13</td>
+    </tr>
+    <tr>
+      <td>Ariège</td>
+      <td>2.12</td>
+    </tr>
+    <tr>
+      <td>Allier</td>
+      <td>2.09</td>
+    </tr>
+    <tr>
+      <td>Bouches-du-Rhône</td>
+      <td>2.05</td>
+    </tr>
+    <tr>
+      <td>Aude</td>
+      <td>1.99</td>
+    </tr>
+    <tr>
+      <td>Ardèche</td>
+      <td>1.92</td>
+    </tr>
+    <tr>
+      <td>Drôme</td>
+      <td>1.86</td>
+    </tr>
+    <tr>
+      <td>Haute-Corse</td>
+      <td>1.81</td>
+    </tr>
+    <tr>
+      <td>Alpes-de-Haute-Provence</td>
+      <td>1.75</td>
+    </tr>
+    <tr>
+      <td>Aveyron</td>
+      <td>1.62</td>
+    </tr>
+    <tr>
+      <td>Côtes-d'Armor</td>
+      <td>1.54</td>
+    </tr>
+    <tr>
+      <td>Charente</td>
+      <td>1.52</td>
+    </tr>
+    <tr>
+      <td>Corrèze</td>
+      <td>1.35</td>
+    </tr>
+    <tr>
+      <td>Cantal</td>
+      <td>1.34</td>
+    </tr>
+    <tr>
+      <td>Ardennes</td>
+      <td>1.34</td>
+    </tr>
+    <tr>
+      <td>Aisne</td>
+      <td>1.21</td>
+    </tr>
+    <tr>
+      <td>Doubs</td>
+      <td>1.19</td>
+    </tr>
+    <tr>
+      <td>Gers</td>
+      <td>1.10</td>
+    </tr>
+  </tbody>
+</table><br>Requête : SELECT regions, velo_2022 FROM dd_economie_departement WHERE velo_2022 BETWEEN 1 AND 4 ORDER BY velo_2022 DESC<br>
+<br>2. Diplômés >= 78%<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>regions</th>
+      <th>te_2014</th>
+      <th>te_2022</th>
+      <th>part_des_diplomés</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ain</td>
+      <td>69.148365</td>
+      <td>72.02</td>
+      <td>78.7</td>
+    </tr>
+    <tr>
+      <td>Alpes-de-Haute-Provence</td>
+      <td>62.710589</td>
+      <td>65.64</td>
+      <td>78.9</td>
+    </tr>
+    <tr>
+      <td>Hautes-Alpes</td>
+      <td>67.462064</td>
+      <td>69.98</td>
+      <td>81.3</td>
+    </tr>
+    <tr>
+      <td>Alpes-Maritimes</td>
+      <td>64.000590</td>
+      <td>66.96</td>
+      <td>78.5</td>
+    </tr>
+    <tr>
+      <td>Corse-du-Sud</td>
+      <td>63.616986</td>
+      <td>68.13</td>
+      <td>78.3</td>
+    </tr>
+    <tr>
+      <td>Haute-Corse</td>
+      <td>59.066042</td>
+      <td>67.88</td>
+      <td>78.5</td>
+    </tr>
+    <tr>
+      <td>Eure</td>
+      <td>64.700000</td>
+      <td>66.75</td>
+      <td>82.8</td>
+    </tr>
+    <tr>
+      <td>Haute-Garonne</td>
+      <td>64.903200</td>
+      <td>67.64</td>
+      <td>84.3</td>
+    </tr>
+    <tr>
+      <td>Gironde</td>
+      <td>63.538358</td>
+      <td>68.34</td>
+      <td>81.4</td>
+    </tr>
+    <tr>
+      <td>Hérault</td>
+      <td>57.656511</td>
+      <td>61.71</td>
+      <td>79.5</td>
+    </tr>
+  </tbody>
+</table><br>Requête : SELECT regions, te_2014, te_2022, part_des_diplomés FROM dd_economie_departement WHERE part_des_diplomés >= 78<br>
+<br>3. Différence EV H/F 2019<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>libelle</th>
+      <th>difference</th>
+    </tr>
+  </thead>
+  <tbody>
+  </tbody>
+</table><br>Requête : 
+SELECT d.libelle, s.evh2019 - s.evf2019 AS difference
+FROM dd_social_department s
+JOIN departements d ON d.libelle = s.annee
+JOIN regions r ON r.reg = d.reg
+WHERE r.libelle = (
+    SELECT r2.annee
+    FROM dd_social_region r2
+    ORDER BY r2.taux_pauvrete_2018 DESC
+    LIMIT 1
+);
+<br>
+<br>4. Estimation population 2023 EVH>=80<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>annee</th>
+      <th>evh2024</th>
+      <th>estimation_pop_2023_million</th>
+      <th>department</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Ain</td>
+      <td>81.4</td>
+      <td>671937.0</td>
+      <td>Ain</td>
+    </tr>
+    <tr>
+      <td>Hautes-Alpes</td>
+      <td>80.7</td>
+      <td>139942.0</td>
+      <td>Hautes-Alpes</td>
+    </tr>
+    <tr>
+      <td>Alpes-Maritimes</td>
+      <td>80.7</td>
+      <td>1110328.0</td>
+      <td>Alpes-Maritimes</td>
+    </tr>
+    <tr>
+      <td>Aveyron</td>
+      <td>80.7</td>
+      <td>279504.0</td>
+      <td>Aveyron</td>
+    </tr>
+    <tr>
+      <td>Bouches-du-Rhône</td>
+      <td>80.8</td>
+      <td>2069118.0</td>
+      <td>Bouches-du-Rhône</td>
+    </tr>
+    <tr>
+      <td>Corrèze</td>
+      <td>80.1</td>
+      <td>237077.0</td>
+      <td>Corrèze</td>
+    </tr>
+    <tr>
+      <td>Corse-du-Sud</td>
+      <td>80.2</td>
+      <td>163955.0</td>
+      <td>Corse-du-Sud</td>
+    </tr>
+    <tr>
+      <td>Dordogne</td>
+      <td>80.3</td>
+      <td>411382.0</td>
+      <td>Dordogne</td>
+    </tr>
+    <tr>
+      <td>Eure-et-Loir</td>
+      <td>82.4</td>
+      <td>428994.0</td>
+      <td>Eure-et-Loir</td>
+    </tr>
+    <tr>
+      <td>Finistère</td>
+      <td>80.9</td>
+      <td>926065.0</td>
+      <td>Finistère</td>
+    </tr>
+    <tr>
+      <td>Haute-Garonne</td>
+      <td>82.0</td>
+      <td>1470367.0</td>
+      <td>Haute-Garonne</td>
+    </tr>
+  </tbody>
+</table><br>Requête : 
+SELECT d.annee, d.evh2024, e.estimation_pop_2023_million, e.department
+FROM dd_social_department d
+JOIN evo_dep e ON e.department = d.annee
+WHERE d.evh2024 >= 80
+<br>
+<br>5. EVH/EVF régions avec TA<=73.5% et PES>10<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>annee</th>
+      <th>evh2024</th>
+      <th>evf2024</th>
+      <th>ta_2019</th>
+      <th>pes_2022</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Hauts-de-France</td>
+      <td>78.1</td>
+      <td>84.1</td>
+      <td>71.4</td>
+      <td>11.61</td>
+    </tr>
+    <tr>
+      <td>Occitanie</td>
+      <td>80.3</td>
+      <td>85.7</td>
+      <td>73.0</td>
+      <td>11.95</td>
+    </tr>
+    <tr>
+      <td>Provence-Alpes-Côte d'Azur</td>
+      <td>80.7</td>
+      <td>86.0</td>
+      <td>72.5</td>
+      <td>10.01</td>
+    </tr>
+    <tr>
+      <td>Martinique</td>
+      <td>78.4</td>
+      <td>84.1</td>
+      <td>71.7</td>
+      <td>11.13</td>
+    </tr>
+    <tr>
+      <td>La Réunion</td>
+      <td>78.5</td>
+      <td>84.1</td>
+      <td>69.3</td>
+      <td>11.03</td>
+    </tr>
+  </tbody>
+</table><br>Requête : 
+SELECT annee, t1.evh2024, t1.evf2024, t2.ta_2019, t2.pes_2022
+FROM dd_social_region t1
+JOIN dd_economie_regions t2 ON t2.regions = t1.annee
+WHERE ta_2019 <= 73.5 AND pes_2022 > 10
+<br>
+<br>6 Positif<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>totale_1</th>
+      <th>department</th>
+      <th>libelle</th>
+      <th>reg</th>
+      <th>libelle</th>
+      <th>reg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>0.006</td>
+      <td>Corse-du-Sud</td>
+      <td>Corse-du-Sud</td>
+      <td>94</td>
+      <td>Corse</td>
+      <td>94</td>
+    </tr>
+    <tr>
+      <td>0.008</td>
+      <td>Haute-Corse</td>
+      <td>Haute-Corse</td>
+      <td>94</td>
+      <td>Corse</td>
+      <td>94</td>
+    </tr>
+    <tr>
+      <td>0.002</td>
+      <td>Côtes-d'Armor</td>
+      <td>Côtes-d'Armor</td>
+      <td>53</td>
+      <td>Bretagne</td>
+      <td>53</td>
+    </tr>
+    <tr>
+      <td>0.003</td>
+      <td>Finistère</td>
+      <td>Finistère</td>
+      <td>53</td>
+      <td>Bretagne</td>
+      <td>53</td>
+    </tr>
+    <tr>
+      <td>0.009</td>
+      <td>Ille-et-Vilaine</td>
+      <td>Ille-et-Vilaine</td>
+      <td>53</td>
+      <td>Bretagne</td>
+      <td>53</td>
+    </tr>
+    <tr>
+      <td>0.006</td>
+      <td>Morbihan</td>
+      <td>Morbihan</td>
+      <td>53</td>
+      <td>Bretagne</td>
+      <td>53</td>
+    </tr>
+    <tr>
+      <td>0.018</td>
+      <td>Guyane</td>
+      <td>Guyane</td>
+      <td>3</td>
+      <td>Guyane</td>
+      <td>3</td>
+    </tr>
+    <tr>
+      <td>0.004</td>
+      <td>La Réunion</td>
+      <td>La Réunion</td>
+      <td>4</td>
+      <td>La Réunion</td>
+      <td>4</td>
+    </tr>
+  </tbody>
+</table><br>Requête : 
+SELECT e.totale_1, e.department, d.libelle, d.reg, r.libelle, r.reg
+FROM evo_dep e
+JOIN departements d ON d.libelle = e.department
+JOIN regions r ON r.reg = d.reg
+WHERE d.reg IN (
+    SELECT d.reg
+    FROM evo_dep e
+    JOIN departements d ON d.libelle = e.department
+    GROUP BY d.reg
+    HAVING MIN(e.totale_1) > 0
+)
+<br>
+<br>6 Négatif<br><table border="1" class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th>totale_1</th>
+      <th>department</th>
+      <th>libelle</th>
+      <th>reg</th>
+      <th>libelle</th>
+      <th>reg</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>-0.007</td>
+      <td>Guadeloupe</td>
+      <td>Guadeloupe</td>
+      <td>1</td>
+      <td>Guadeloupe</td>
+      <td>1</td>
+    </tr>
+    <tr>
+      <td>-0.013</td>
+      <td>Martinique</td>
+      <td>Martinique</td>
+      <td>2</td>
+      <td>Martinique</td>
+      <td>2</td>
+    </tr>
+  </tbody>
+</table><br>Requête : 
+SELECT e.totale_1, e.department, d.libelle, d.reg, r.libelle, r.reg
+FROM evo_dep e
+JOIN departements d ON d.libelle = e.department
+JOIN regions r ON r.reg = d.reg
+WHERE d.reg IN (
+    SELECT d.reg
+    FROM evo_dep e
+    JOIN departements d ON d.libelle = e.department
+    GROUP BY d.reg
+    HAVING MAX(e.totale_1) < 0
+)
+<br>
